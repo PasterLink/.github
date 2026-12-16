@@ -52,11 +52,18 @@ curl -X POST https://pasterlink.com/api/v1/pastes \
 | **Safe retries** | Send an `Idempotency-Key` header when creating pastes |
 | **Reference** | [pasterlink.com/docs/api](https://pasterlink.com/docs/api) |
 
-Need to upload many pastes at once? Download the [Python bulk uploader](https://pasterlink.com/docsapi/pasterlink-bulk-uploader.zip). It reads a TXT or CSV file and handles rate limits for you.
+Working in Python? The [official Python client](https://github.com/PasterLink/pasterlink-python) wraps the API and adds a `pasterlink` command-line tool, including bulk uploads from a TXT or CSV file. The standalone [bulk uploader script](https://pasterlink.com/docsapi/pasterlink-bulk-uploader.zip) is still available.
 
 ## Open source
 
-This organization hosts PasterLink's official open-source tools, SDKs and examples. Repositories are listed here as they are released.
+PasterLink's official open-source tools, SDKs and examples:
+
+| Repository | What it is |
+|---|---|
+| [**pasterlink-api**](https://github.com/PasterLink/pasterlink-api) | OpenAPI 3.1 specification, Postman collection, cURL / Python / JavaScript examples and the bulk uploader for the REST API |
+| [**pasterlink-python**](https://github.com/PasterLink/pasterlink-python) | Official Python client and `pasterlink` command-line tool: typed API client, safe retries and bulk uploads |
+
+More repositories are listed here as they are released.
 
 ## Security
 
