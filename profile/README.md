@@ -30,7 +30,7 @@
 - **Accounts** add editing, public profiles and followers.
 - **Password-protected pastes** for content you only want some people to read.
 - **Creator Mode** adds paste analytics, updated every few minutes, and access to the REST API.
-- **Telegram bot.** [@PasterLink_bot](https://t.me/PasterLink_bot) creates pastes from Telegram, as a guest or connected to a Creator account.
+- **Telegram bot.** [@PasterLink_bot](https://t.me/PasterLink_bot) creates pastes from Telegram, as a guest or connected to a Creator account. Creators can also run their own bot with the open-source [pasterlink-telegram-bot](https://github.com/PasterLink/pasterlink-telegram-bot).
 
 ## For developers
 
@@ -62,6 +62,7 @@ PasterLink's official open-source tools, SDKs and examples:
 |---|---|
 | [**pasterlink-api**](https://github.com/PasterLink/pasterlink-api) | OpenAPI 3.1 specification, Postman collection, cURL / Python / JavaScript examples and the bulk uploader for the REST API |
 | [**pasterlink-python**](https://github.com/PasterLink/pasterlink-python) | Official Python client and `pasterlink` command-line tool: typed API client, safe retries and bulk uploads. On PyPI as [`pasterlink`](https://pypi.org/project/pasterlink/) |
+| [**pasterlink-telegram-bot**](https://github.com/PasterLink/pasterlink-telegram-bot) | Self-hostable Telegram bot for managing your pastes with a Creator API key: create, list, edit and delete from your own bot, with encrypted key storage. Runs with Docker or Python. Separate from the official [@PasterLink_bot](https://t.me/PasterLink_bot) |
 
 More repositories are listed here as they are released.
 
