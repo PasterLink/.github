@@ -30,7 +30,7 @@
 - **Accounts** add editing, public profiles and followers.
 - **Password-protected pastes** for content you only want some people to read.
 - **Creator Mode** adds paste analytics, updated every few minutes, and access to the REST API.
-- **Telegram bot.** [@PasterLink_bot](https://t.me/PasterLink_bot) creates pastes from Telegram, as a guest or connected to a Creator account. Creators can also run their own bot with the open-source [pasterlink-telegram-bot](https://github.com/PasterLink/pasterlink-telegram-bot).
+- **Telegram bot.** [@PasterLinkBot](https://t.me/PasterLinkBot) creates pastes from Telegram (the earlier [@PasterLink_bot](https://t.me/PasterLink_bot) still works), as a guest or connected to a Creator account. Creators can also run their own bot with the open-source [pasterlink-telegram-bot](https://github.com/PasterLink/pasterlink-telegram-bot).
 
 ## For developers
 
