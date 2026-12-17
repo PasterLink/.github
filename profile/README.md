@@ -62,7 +62,7 @@ PasterLink's official open-source tools, SDKs and examples:
 |---|---|
 | [**pasterlink-api**](https://github.com/PasterLink/pasterlink-api) | OpenAPI 3.1 specification, Postman collection, cURL / Python / JavaScript examples and the bulk uploader for the REST API |
 | [**pasterlink-python**](https://github.com/PasterLink/pasterlink-python) | Official Python client and `pasterlink` command-line tool: typed API client, safe retries and bulk uploads. On PyPI as [`pasterlink`](https://pypi.org/project/pasterlink/) |
-| [**pasterlink-telegram-bot**](https://github.com/PasterLink/pasterlink-telegram-bot) | Self-hostable Telegram bot for managing your pastes with a Creator API key: create, list, edit and delete from your own bot, with encrypted key storage. Runs with Docker or Python. Separate from the official [@PasterLink_bot](https://t.me/PasterLink_bot) |
+| [**pasterlink-telegram-bot**](https://github.com/PasterLink/pasterlink-telegram-bot) | Self-hostable Telegram bot for managing your pastes with a Creator API key: create, list, edit and delete from your own bot, with encrypted key storage. Runs with Docker or Python. Separate from the official [@PasterLinkBot](https://t.me/PasterLinkBot) |
 
 More repositories are listed here as they are released.
 
